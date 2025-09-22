@@ -1,11 +1,13 @@
 .testimonial-section {
-  padding: 60px 20px;
+  padding: 80px 20px;
   text-align: center;
-  background: #fff;
+  background: var(--bg-color);
   position: relative;
   overflow: hidden;
 }
-
+.dark .testimonial-section {
+  background: var(--bg-color);
+}
 /* Add subtle background animation */
 .testimonial-section::before {
   content: '';
@@ -83,6 +85,8 @@
 
 .testimonial-card {
   background: linear-gradient(135deg, #fff, #f8f9fa);
+  padding: 10px 20px;
+  color: var(--text-color);
   padding: 30px;
   border-radius: 20px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
@@ -100,6 +104,9 @@
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
+}
+.dark .testimonial-card {
+  background: linear-gradient(135deg, var(--bg-color) 30%, #505158 90%);
 }
 
 /* Epic background glow for testimonial cards */
@@ -120,39 +127,7 @@
 
 .testimonial-card:hover::before {
   opacity: 1;
-  transform: scale(1.2);
-}
-
-/* Mind-blowing card hover effects */
-.testimonial-card:hover {
-  opacity: 1;
-  transform: 
-    translateY(-20px) 
-    translateZ(40px) 
-    rotateX(-8deg) 
-    scale(1.08);
-  box-shadow: 
-    0 25px 50px rgba(0, 0, 0, 0.15),
-    0 15px 30px rgba(52, 152, 219, 0.3),
-    inset 0 1px 0 rgba(255, 255, 255, 0.6);
-  border: 1px solid rgba(52, 152, 219, 0.3);
-  animation: cardFloat 3s ease-in-out infinite;
-}
-
-.swiper-slide-active .testimonial-card {
-  opacity: 1;
-  transform: scale(1.05);
-  box-shadow: 
-    0 15px 35px rgba(0, 0, 0, 0.1),
-    0 8px 20px rgba(52, 152, 219, 0.2);
-}
-
-.swiper-slide-active .testimonial-card:hover {
-  transform: 
-    translateY(-25px) 
-    translateZ(50px) 
-    rotateX(-10deg) 
-    scale(1.12);
+  transform: scale(1);
 }
 
 .quote-icon {
@@ -204,7 +179,7 @@
 
 .testimonial-card p {
   font-size: 0.95rem;
-  color: #444;
+  color:var(--text-color);
   margin: 10px 0 15px;
   transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
   position: relative;
@@ -213,7 +188,7 @@
 }
 
 .testimonial-card:hover p {
-  color: #2c3e50;
+  color: var(--text-color);
   transform: translateY(-5px) translateZ(15px);
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
 }
@@ -248,6 +223,7 @@
 .stars span:nth-child(5) { animation-delay: 0.8s; }
 
 .testimonial-card h3 {
+  color: var(--text-color);
   font-size: 1.1rem;
   margin: 10px 0 5px;
   font-weight: bold;
@@ -257,21 +233,21 @@
 }
 
 .testimonial-card:hover h3 {
-  color: #2c3e50;
+  color: var(--text-color);
   transform: translateY(-3px) translateZ(15px);
   text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
 }
 
 .testimonial-card .role {
   font-size: 0.9rem;
-  color: #666;
+  color: var(--muted-color);
   transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
   position: relative;
   z-index: 2;
 }
 
 .testimonial-card:hover .role {
-  color: #7f8c8d;
+  color: var(--muted-color);
   transform: translateY(-2px) translateZ(10px);
 }
 
